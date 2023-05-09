@@ -1,24 +1,5 @@
 **Welcome to the Terminal-Agent-X wiki!** 👻
 
-
-<!-- TOC -->
-
-- [功能及示例](#%E5%8A%9F%E8%83%BD%E5%8F%8A%E7%A4%BA%E4%BE%8B)
-    - [生成代码并执行](#%E7%94%9F%E6%88%90%E4%BB%A3%E7%A0%81%E5%B9%B6%E6%89%A7%E8%A1%8C)
-    - [使用中文提问](#%E4%BD%BF%E7%94%A8%E4%B8%AD%E6%96%87%E6%8F%90%E9%97%AE)
-    - [生成多行代码](#%E7%94%9F%E6%88%90%E5%A4%9A%E8%A1%8C%E4%BB%A3%E7%A0%81)
-    - [生成完整的markdown指引](#%E7%94%9F%E6%88%90%E5%AE%8C%E6%95%B4%E7%9A%84markdown%E6%8C%87%E5%BC%95)
-- [常见问题](#%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
-    - [需要开启代理吗？](#%E9%9C%80%E8%A6%81%E5%BC%80%E5%90%AF%E4%BB%A3%E7%90%86%E5%90%97)
-    - [[Linux] 安装后显示 bash: /home/codespace/.local/bin/tax: No such file or directory](#linux-%E5%AE%89%E8%A3%85%E5%90%8E%E6%98%BE%E7%A4%BA-bash-homecodespacelocalbintax-no-such-file-or-directory)
-    - [为什么需要等待很久才能看到结果？](#%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81%E7%AD%89%E5%BE%85%E5%BE%88%E4%B9%85%E6%89%8D%E8%83%BD%E7%9C%8B%E5%88%B0%E7%BB%93%E6%9E%9C)
-    - [中文支持](#%E4%B8%AD%E6%96%87%E6%94%AF%E6%8C%81)
-    - [[OpenAI_KEY] 出现错误：Error: OpenAI key not found. Please specify it in system environment variables or pass it as an argument.](#openai_key-%E5%87%BA%E7%8E%B0%E9%94%99%E8%AF%AFerror-openai-key-not-found-please-specify-it-in-system-environment-variables-or-pass-it-as-an-argument)
-    - [[OpenAI_KEY] 出现错误：Error: Invalid API key provided. Please check that your API key is valid.](#openai_key-%E5%87%BA%E7%8E%B0%E9%94%99%E8%AF%AFerror-invalid-api-key-provided-please-check-that-your-api-key-is-valid)
-    - [[Windows] 为什么不支持Windows Powershell？为什么用 Python-requests？为什么不支持早期版本的Windows？](#windows-%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E6%94%AF%E6%8C%81windows-powershell%E4%B8%BA%E4%BB%80%E4%B9%88%E7%94%A8-python-requests%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E6%94%AF%E6%8C%81%E6%97%A9%E6%9C%9F%E7%89%88%E6%9C%AC%E7%9A%84windows)
-    - [不满意输出？](#%E4%B8%8D%E6%BB%A1%E6%84%8F%E8%BE%93%E5%87%BA)
-
-<!-- /TOC -->
 ## 功能及示例
 
 ### 生成代码并执行
