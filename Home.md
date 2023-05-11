@@ -116,9 +116,9 @@ $ tax write a python code for fibonacci --openai_key sk-xxx
 请检查你的 `OpenAI_KEY` 是否正确，包括账户是否有余额。
 
 
-### [Windows] 为什么不支持Windows Powershell？为什么用 Python-requests？为什么不支持早期版本的Windows？
+### [Windows] 为什么不用 Python-requests？为什么不支持早期版本的Windows？
 
-目前Windows系统仅支持 `cmd` 和 `WSL`。
+目前Windows系统仅支持 `cmd` 和 `WSL`。'Powershell' 提供了一个测试版本但是有待完善。
 
 Windows Powershell 中的 `curl` 本质上是 `Invoke-WebRequest` 的 alias，功能非常有限，初始版本还没有提供对应支持。早于 `Windows 10` 的系统不自带 `curl`，需要下载 `curl on Windows` 才能使用。
 
