@@ -14,7 +14,6 @@ Do you want to execute the command? (y/n)  y
 ```
 
 ### 使用中文提问
-目前仅支持 `WSL` 和 `Linux` 上使用中文提问。
 
 ```bash
 $ tax 现在有多个形如 ViT-coco-64-0.2-0.5-0.15-1682613197.log 的文件，使用bash打印出每个文件的最后一行和对应的文件名
