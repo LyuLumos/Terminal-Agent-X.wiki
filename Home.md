@@ -76,12 +76,22 @@ $ head docker-manual.md
     sudo apt-get install apt-transport-https ca-certificates curl gnupg lsb-release
 ```
 
-这个过程等同于向 `GPT-3.5-turbo` 发送单次询问请求。
+这个过程等同于向 `gpt-3.5-turbo` 发送单次询问请求。
 
 ### 使用自己的key执行单次请求
 
 ```bash
-$ tax write a python code for fibonacci --openai_key sk-xxx
+$ tax write a python code for fibonacci --key sk-xxx
+```
+
+### 使用URL
+
+`tax` 默认调用的是 `openai_gfw`，即我搭建的代理服务器，这样可以在中国大陆境内使用。其他的一些示例如下：
+
+```bash
+tax <prompt>                 # 此命令同 tax <prompt> --url openai_gfw
+tax <prompt> --url openai    # 如果你的环境不在GFW之下，可以直接访问OpenAI，速度会更快
+tax <prompt> --url claude    # Anthropic Claude API
 ```
 
 ## 常见问题
@@ -90,7 +100,7 @@ $ tax write a python code for fibonacci --openai_key sk-xxx
 
 不需要。我搭建了反代理服务 https://api.lyulumos.space/，可以不开代理访问，但是相较于直接访问 OpenAI API，速度会慢一些。
 
-暂时不使用官方api，因为从亚洲地区使用官方api可能会导致封号。考虑到部分使用者难以具体指定使用某地的代理，因此统一请求到自建代理服务。后续版本会开放选项。
+暂时不使用官方api，因为从亚洲地区使用官方api可能会导致封号。考虑到部分使用者难以具体指定使用某地的代理，因此统一请求到自建代理服务。
 
 ### [Linux] 安装后显示 `bash: /home/codespace/.local/bin/tax: No such file or directory`
 
@@ -102,7 +112,11 @@ $ tax write a python code for fibonacci --openai_key sk-xxx
 
 ### 中文支持
 
-可以在Linux/WSL环境下使用中文，当前版本 `0.1.0` 在Windows下由于编码原因不支持中文。
+支持。理论上还支持日文等大部分语言。
+
+```bash
+$ tax ハノイの塔を完成させるためのpythonコードを書く
+```
 
 ### [OpenAI_KEY] 出现错误：`Error: OpenAI key not found. Please specify it in system environment variables or pass it as an argument.`
 
@@ -115,11 +129,11 @@ $ tax write a python code for fibonacci --openai_key sk-xxx
 请检查你的 `OpenAI_KEY` 是否正确，包括账户是否有余额。
 
 
-### [Windows] 为什么不用 Python-requests？为什么不支持早期版本的Windows？
+### [Windows] 为什么不用 Python-requests？
 
-目前Windows系统仅支持 `cmd` 和 `WSL`。'Powershell' 提供了一个测试版本但是有待完善。
+目前Windows系统仅支持 `cmd` 和 `WSL`。'Powershell' 提供了一个比较妥协的版本但是有待完善。
 
-Windows Powershell 中的 `curl` 本质上是 `Invoke-WebRequest` 的 alias，功能非常有限，初始版本还没有提供对应支持。早于 `Windows 10` 的系统不自带 `curl`，需要下载 `curl on Windows` 才能使用。
+Windows Powershell 中的 `curl` 本质上是 `Invoke-WebRequest` 的 alias，功能非常有限。
 
 我在之前的版本中实现了 `Python-requests` 的版本，但是需要等待约45s才能返回结果，出于速度考虑，目前仍选择使用 `curl` 发送请求。
 
