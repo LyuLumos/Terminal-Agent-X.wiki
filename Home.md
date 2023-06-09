@@ -62,7 +62,7 @@ Too Long; Don't Read. 可以查看 https://paste.ubuntu.com/p/TzV5RMZ8xN/
 对于一些需要多步操作的功能，可以使用以下命令输出完整的markdown操作引导。
 
 ```bash
-$ tax how to install docker on ubuntu --file docker-manual.md
+$ tax how to install docker on ubuntu -o docker-manual.md
 $ head docker-manual.md
     1. Update the apt package index
 
@@ -92,6 +92,12 @@ $ tax write a python code for fibonacci --key sk-xxx
 tax <prompt>                 # 此命令同 tax <prompt> --url openai_gfw
 tax <prompt> --url openai    # 如果你的环境不在GFW之下，可以直接访问OpenAI，速度会更快
 tax <prompt> --url claude    # Anthropic Claude API
+```
+
+### 文件读取
+
+```bash
+$ tax -i tests/multiprocess.py 给这个python代码加上注释
 ```
 
 ## 常见问题
