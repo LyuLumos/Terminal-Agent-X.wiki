@@ -86,11 +86,11 @@ $ tax write a python code for fibonacci --key sk-xxx
 
 ### 使用URL
 
-`tax` 默认调用的是 `openai_gfw`，即我搭建的代理服务器，这样可以在中国大陆境内使用。其他的一些示例如下：
+`tax` 默认调用的是 `openai`。其他的一些示例如下：
 
 ```bash
-tax <prompt>                 # 此命令同 tax <prompt> --url openai_gfw
-tax <prompt> --url openai    # 如果你的环境不在GFW之下，可以直接访问OpenAI，速度会更快
+tax <prompt>                 # 此命令同 tax <prompt> --url openai
+tax <prompt> --url openai_gfw    # 如果你的环境在GFW之下，可以使用内置代理访问
 tax <prompt> --url claude    # Anthropic Claude API
 ```
 
